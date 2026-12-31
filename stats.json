@@ -1,12 +1,12 @@
 {
   "username": "leozaow",
-  "reference_date": "2026-12-30",
-  "generated_at": "2026-12-30T14:25:58.364646+00:00",
+  "reference_date": "2026-12-31",
+  "generated_at": "2026-12-31T14:37:51.307934+00:00",
   "is_complete_history": true,
   "current_streak": {
-    "length": 9,
+    "length": 10,
     "start_date": "2026-12-22",
-    "end_date": "2026-12-30"
+    "end_date": "2026-12-31"
   },
   "longest_streak": {
     "length": 22,
@@ -17,7 +17,7 @@
     "current": {
       "length": 7,
       "start_date": "2026-11-16",
-      "end_date": "2026-12-30"
+      "end_date": "2026-12-31"
     },
     "longest": {
       "length": 20,
@@ -25,18 +25,13 @@
       "end_date": "2024-09-29"
     }
   },
-  "contributions_last_year": 1105,
-  "active_days_last_year": 97,
-  "total_contributions": 1384,
-  "total_active_days": 188,
+  "contributions_last_year": 1111,
+  "active_days_last_year": 98,
+  "total_contributions": 1390,
+  "total_active_days": 189,
   "history_start": "2015-01-12",
-  "history_end": "2026-12-30",
+  "history_end": "2026-12-31",
   "recent_activity_days": [
-    {
-      "date": "2026-11-26",
-      "count": 0,
-      "is_current_streak": false
-    },
     {
       "date": "2026-11-27",
       "count": 14,
@@ -204,7 +199,12 @@
     },
     {
       "date": "2026-12-30",
-      "count": 4,
+      "count": 9,
+      "is_current_streak": true
+    },
+    {
+      "date": "2026-12-31",
+      "count": 1,
       "is_current_streak": true
     }
   ]
